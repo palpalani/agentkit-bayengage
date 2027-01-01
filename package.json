@@ -46,7 +46,7 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "@openai/agents": "^0.24.0",
+    "@openai/agents": "^0.25.0",
     "axios": "^1.23.0",
     "zod": "^4.6.7"
   },
